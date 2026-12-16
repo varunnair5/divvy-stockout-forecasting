@@ -1,14 +1,71 @@
-# Where and When Do Divvy Stations Run Out?
+# Divvy Stockout Forecasting & Operations Analytics
 
-A cloud-native data pipeline that captures Chicago's Divvy bike-share station feed every minute, models it in Snowflake with dbt, measures where and when stations run empty or full, and forecasts which stations will run out in the next hour, so rebalancing crews can get there first.
+### University of Chicago | MS in Applied Data Science | Autumn 2026
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+## Project Overview
+
+How can Chicago's Divvy bike-share system anticipate bike shortages and allocate its rebalancing resources more effectively?
+
+Our team developed an end-to-end cloud-native data pipeline and machine learning solution that captures live station inventory, identifies recurring stockout patterns, and forecasts which stations are most likely to run out of bikes.
+
+The solution translates large-scale operational data into actionable recommendations through an interactive dashboard designed around the needs of dispatchers and rebalancing crews.
+
+## Project Highlights
+
+| Metric | Result |
+|---|---:|
+| Live station readings collected | 126.3 million |
+| Historical trips analyzed | 37.3 million |
+| Stockout events identified | 44,255 |
+| Repeat-stockout stations identified | 490 |
+| Next-hour new stockouts captured by top-25 predictions | 43% |
+| Historical station-pattern baseline | 19% |
+
+## Project Resources
+
+- [Final Presentation](docs/slides/Divvy_Stockouts_Final_Deck.pdf)
+- [Dashboard and Implementation Screenshots](docs/screenshots/)
+- [Machine Learning Notebook](notebooks/stockout_forecast.ipynb)
+- [Original Team Repository](https://github.com/RoPillay/divvy-project)
+
+## My Contributions
+
+As part of a four-person project team, I contributed to collaborative problem-solving, interpretation of analytical findings, and the development of operational recommendations.
+
+My focus included:
+
+- Translating stockout patterns and forecasting results into actionable business recommendations.
+- Evaluating how predictive analytics could support station prioritization and rebalancing decisions.
+- Contributing to collaborative technical discussions and project development.
+- Communicating the project's operational implications through documentation and the final presentation.
+
+This project strengthened my ability to connect cloud-native data engineering and machine learning with real-world business and operational decisions.
+
+## Team & Academic Context
 
 **Team:** Sona Shah · Rohan Pillay · Varun Nair Rajeev · Rajeev Vishwamitra
-**Course:** ADSP Cloud-Native Data Engineering, University of Chicago, Autumn 2026
+
+**Course:** ADSP 31011 — Cloud-Native Data Engineering
+
+**Institution:** University of Chicago
+
+**Quarter:** Autumn 2026
+
+This repository is a portfolio fork of our original collaborative project. The technical implementation and results represent the collective work of the team.
+
+## Solution Architecture
 
 ![Architecture](docs/slides/pipeline_architecture.png)
 
 ---
-
 ## The Problem
 
 **Who:** Lyft's Divvy operations team, the dispatchers and crews who move bikes between about 1,190 docked stations by truck.
